@@ -1,8 +1,8 @@
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "@id": "https://pirr.museumofone.art/id/pir-prj-pyp5yx3w/",
-  "url": "https://pirr.museumofone.art/id/pir-prj-pyp5yx3w/",
+  "@id": "https://registry.museumofone.art/id/pir-prj-pyp5yx3w/",
+  "url": "https://registry.museumofone.art/id/pir-prj-pyp5yx3w/",
   "name": "Phenomenological Methods and Diagnostic Reading",
   "description": "How can readers distinguish what a critic observes, what they infer and where another interpretation becomes possible?",
   "datePublished": "2026-12-21",
@@ -15,7 +15,7 @@
     "@type": "PropertyValue",
     "propertyID": "PIRR project ID",
     "value": "pir-prj-pyp5yx3w",
-    "url": "https://pirr.museumofone.art/id/pir-prj-pyp5yx3w/"
+    "url": "https://registry.museumofone.art/id/pir-prj-pyp5yx3w/"
   },
   "about": {
     "@type": "ResearchProject",
@@ -28,7 +28,7 @@
     "https://www.museumofone.art/analytical-diagnostic-tools/"
   ],
   "relatedLink": [
-    "https://pirr.museumofone.art/reference/moo-program-2b3ad664cbd92f69b862db8c/",
-    "https://pirr.museumofone.art/reference/moo-program-fc96d462c463652ce260cd27/"
+    "https://registry.museumofone.art/reference/moo-program-2b3ad664cbd92f69b862db8c/",
+    "https://registry.museumofone.art/reference/moo-program-fc96d462c463652ce260cd27/"
   ]
 }

@@ -17,7 +17,7 @@ if (form) {
     words: fold(el.innerText + ' ' + el.dataset.terms + ' PIRR ' + el.dataset.kind)
   }));
   function show() {
-    const raw = query.value.trim().replace(/^https:\/\/pirr\.museumofone\.art\/(?:id|reference)\//i,'').replace(/\/$/,'');
+    const raw = query.value.trim().replace(/^https:\/\/(?:registry|pirr)\.museumofone\.art\/(?:id|reference)\//i,'').replace(/\/$/,'');
     const exact = /^(?:pir-prj-[a-z\d]{8}|moo-program-[a-f\d]{24})$/i.test(raw);
     const terms = fold(raw).split(' ').filter(Boolean);
     let count = 0;

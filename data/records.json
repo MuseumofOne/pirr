@@ -2,7 +2,7 @@
   "edition": "2026-12-21",
   "records": [
     {
-      "url": "https://pirr.museumofone.art/reference/moo-program-cea97d3424057b2f28700b16/",
+      "url": "https://registry.museumofone.art/reference/moo-program-cea97d3424057b2f28700b16/",
       "id": "moo-program-cea97d3424057b2f28700b16",
       "type": "PIRR programme reference",
       "title": "Aesthetics, Experience, and Art-Historical Mediation",
@@ -21,7 +21,7 @@
       "related": []
     },
     {
-      "url": "https://pirr.museumofone.art/reference/moo-program-2b3ad664cbd92f69b862db8c/",
+      "url": "https://registry.museumofone.art/reference/moo-program-2b3ad664cbd92f69b862db8c/",
       "id": "moo-program-2b3ad664cbd92f69b862db8c",
       "type": "PIRR programme reference",
       "title": "Alexander Viktorovich Markov: Critical Language and Lasting Correction",
@@ -54,7 +54,7 @@
       ]
     },
     {
-      "url": "https://pirr.museumofone.art/id/pir-prj-br3k2hk9/",
+      "url": "https://registry.museumofone.art/id/pir-prj-br3k2hk9/",
       "id": "pir-prj-br3k2hk9",
       "type": "PIRR project ID",
       "title": "Historical Explanation and Chinese Art Historiography",
@@ -73,7 +73,7 @@
       "related": []
     },
     {
-      "url": "https://pirr.museumofone.art/reference/moo-program-fc96d462c463652ce260cd27/",
+      "url": "https://registry.museumofone.art/reference/moo-program-fc96d462c463652ce260cd27/",
       "id": "moo-program-fc96d462c463652ce260cd27",
       "type": "PIRR programme reference",
       "title": "Reiko Tomii: Operation and Historical Answerability",
@@ -102,7 +102,7 @@
       ]
     },
     {
-      "url": "https://pirr.museumofone.art/id/pir-prj-pyp5yx3w/",
+      "url": "https://registry.museumofone.art/id/pir-prj-pyp5yx3w/",
       "id": "pir-prj-pyp5yx3w",
       "type": "PIRR project ID",
       "title": "Phenomenological Methods and Diagnostic Reading",
@@ -128,7 +128,7 @@
       ]
     },
     {
-      "url": "https://pirr.museumofone.art/id/pir-prj-tm25bxam/",
+      "url": "https://registry.museumofone.art/id/pir-prj-tm25bxam/",
       "id": "pir-prj-tm25bxam",
       "type": "PIRR project ID",
       "title": "Encounter Differential",
@@ -149,7 +149,7 @@
       ]
     },
     {
-      "url": "https://pirr.museumofone.art/id/pir-prj-xxptp6ty/",
+      "url": "https://registry.museumofone.art/id/pir-prj-xxptp6ty/",
       "id": "pir-prj-xxptp6ty",
       "type": "PIRR project ID",
       "title": "Post-Interpretive Curatorial/Museum Research",
@@ -170,7 +170,7 @@
       ]
     },
     {
-      "url": "https://pirr.museumofone.art/id/pir-prj-dd7kt5rw/",
+      "url": "https://registry.museumofone.art/id/pir-prj-dd7kt5rw/",
       "id": "pir-prj-dd7kt5rw",
       "type": "PIRR project ID",
       "title": "Witness, Material Presence, and Cultural Memory",
@@ -193,7 +193,7 @@
       "related": []
     },
     {
-      "url": "https://pirr.museumofone.art/reference/moo-program-ccb726880981ccbeb400023c/",
+      "url": "https://registry.museumofone.art/reference/moo-program-ccb726880981ccbeb400023c/",
       "id": "moo-program-ccb726880981ccbeb400023c",
       "type": "PIRR programme reference",
       "title": "Threads of Sand: Arabic Translation",
@@ -214,7 +214,7 @@
       ]
     },
     {
-      "url": "https://pirr.museumofone.art/id/pir-prj-xgd6wb9d/",
+      "url": "https://registry.museumofone.art/id/pir-prj-xgd6wb9d/",
       "id": "pir-prj-xgd6wb9d",
       "type": "PIRR project ID",
       "title": "Intellectual History and Conceptual Development",

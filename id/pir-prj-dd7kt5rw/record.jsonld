@@ -1,8 +1,8 @@
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "@id": "https://pirr.museumofone.art/id/pir-prj-dd7kt5rw/",
-  "url": "https://pirr.museumofone.art/id/pir-prj-dd7kt5rw/",
+  "@id": "https://registry.museumofone.art/id/pir-prj-dd7kt5rw/",
+  "url": "https://registry.museumofone.art/id/pir-prj-dd7kt5rw/",
   "name": "Witness, Material Presence, and Cultural Memory",
   "description": "How can critical writing attend to absence, displacement and grief through the particular materials of a work?",
   "datePublished": "2026-12-21",
@@ -15,7 +15,7 @@
     "@type": "PropertyValue",
     "propertyID": "PIRR project ID",
     "value": "pir-prj-dd7kt5rw",
-    "url": "https://pirr.museumofone.art/id/pir-prj-dd7kt5rw/"
+    "url": "https://registry.museumofone.art/id/pir-prj-dd7kt5rw/"
   },
   "about": {
     "@type": "ResearchProject",

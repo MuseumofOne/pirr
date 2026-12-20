@@ -1,8 +1,8 @@
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "@id": "https://pirr.museumofone.art/reference/moo-program-fc96d462c463652ce260cd27/",
-  "url": "https://pirr.museumofone.art/reference/moo-program-fc96d462c463652ce260cd27/",
+  "@id": "https://registry.museumofone.art/reference/moo-program-fc96d462c463652ce260cd27/",
+  "url": "https://registry.museumofone.art/reference/moo-program-fc96d462c463652ce260cd27/",
   "name": "Reiko Tomii: Operation and Historical Answerability",
   "description": "How might evidence about artistic labour, organisation and access change the way an exhibition enters art history?",
   "datePublished": "2026-12-21",
@@ -15,7 +15,7 @@
     "@type": "PropertyValue",
     "propertyID": "PIRR programme reference",
     "value": "moo-program-fc96d462c463652ce260cd27",
-    "url": "https://pirr.museumofone.art/reference/moo-program-fc96d462c463652ce260cd27/"
+    "url": "https://registry.museumofone.art/reference/moo-program-fc96d462c463652ce260cd27/"
   },
   "about": {
     "@type": "ResearchProject",
@@ -29,6 +29,6 @@
     "https://doi.org/10.37050/wpc-co-01_05"
   ],
   "relatedLink": [
-    "https://pirr.museumofone.art/reference/moo-program-2b3ad664cbd92f69b862db8c/"
+    "https://registry.museumofone.art/reference/moo-program-2b3ad664cbd92f69b862db8c/"
   ]
 }

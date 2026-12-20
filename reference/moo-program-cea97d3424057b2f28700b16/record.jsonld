@@ -1,8 +1,8 @@
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "@id": "https://pirr.museumofone.art/reference/moo-program-cea97d3424057b2f28700b16/",
-  "url": "https://pirr.museumofone.art/reference/moo-program-cea97d3424057b2f28700b16/",
+  "@id": "https://registry.museumofone.art/reference/moo-program-cea97d3424057b2f28700b16/",
+  "url": "https://registry.museumofone.art/reference/moo-program-cea97d3424057b2f28700b16/",
   "name": "Aesthetics, Experience, and Art-Historical Mediation",
   "description": "How can a critic describe an aesthetic experience while accounting for the history that makes the work intelligible?",
   "datePublished": "2026-12-21",
@@ -15,7 +15,7 @@
     "@type": "PropertyValue",
     "propertyID": "PIRR programme reference",
     "value": "moo-program-cea97d3424057b2f28700b16",
-    "url": "https://pirr.museumofone.art/reference/moo-program-cea97d3424057b2f28700b16/"
+    "url": "https://registry.museumofone.art/reference/moo-program-cea97d3424057b2f28700b16/"
   },
   "about": {
     "@type": "ResearchProject",

@@ -1,8 +1,8 @@
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "@id": "https://pirr.museumofone.art/id/pir-prj-xgd6wb9d/",
-  "url": "https://pirr.museumofone.art/id/pir-prj-xgd6wb9d/",
+  "@id": "https://registry.museumofone.art/id/pir-prj-xgd6wb9d/",
+  "url": "https://registry.museumofone.art/id/pir-prj-xgd6wb9d/",
   "name": "Intellectual History and Conceptual Development",
   "description": "Where did the terms of Post-Interpretive Criticism first appear, and how have later arguments changed their meaning?",
   "datePublished": "2026-12-21",
@@ -15,7 +15,7 @@
     "@type": "PropertyValue",
     "propertyID": "PIRR project ID",
     "value": "pir-prj-xgd6wb9d",
-    "url": "https://pirr.museumofone.art/id/pir-prj-xgd6wb9d/"
+    "url": "https://registry.museumofone.art/id/pir-prj-xgd6wb9d/"
   },
   "about": {
     "@type": "ResearchProject",
@@ -27,6 +27,6 @@
     "https://www.museumofone.art/the-living-lexicon/"
   ],
   "relatedLink": [
-    "https://pirr.museumofone.art/reference/moo-program-fc96d462c463652ce260cd27/"
+    "https://registry.museumofone.art/reference/moo-program-fc96d462c463652ce260cd27/"
   ]
 }
